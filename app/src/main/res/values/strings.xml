@@ -1,0 +1,11 @@
+﻿<resources>
+    <string name="app_name">P2P WebRTC Command</string>
+    <string name="connection_state_placeholder">Connection state: %1$s</string>
+    <string name="ice_status_placeholder">ICE: %1$s | DC: %2$s</string>
+    <string name="copy_offer_button">Generate Offer</string>
+    <string name="apply_remote_button">Apply Remote Description</string>
+    <string name="send_command_heading">Send Control Command</string>
+    <string name="command_log_heading">Command Log</string>
+    <string name="remote_sdp_hint">Paste remote SDP / ICE JSON</string>
+    <string name="share_local_label">Share this SDP / ICE JSON with peer:</string>
+</resources>
